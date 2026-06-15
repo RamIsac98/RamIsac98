@@ -46,18 +46,6 @@ Soy ingeniero de sistemas con experiencia en el desarrollo de **arquitecturas ba
 
 ---
 
-### 📌 Proyectos Destacados
-
-> *Aquí puedes enlazar tus repositorios más relevantes. Ejemplo:*
-
-- 🧩 **[API de Gestión de Pedidos](https://github.com/RamIsac98/api-pedidos)** – Backend REST con PHP/CodeIgniter 4 y MySQL (en desarrollo).
-- 🤖 **[Bot de Automatización para WhatsApp](https://github.com/RamIsac98/bot-whatsapp)** – Flujos conversacionales con ManyChat y webhooks.
-- 📊 **[Dashboard de Métricas](https://github.com/RamIsac98/dashboard-metrics)** – Visualización de datos con JavaScript y Chart.js.
-
-*Edita esta sección con tus proyectos reales.*
-
----
-
 ### 📊 Estadísticas y Lenguajes
 
 <p align="center">
@@ -67,26 +55,6 @@ Soy ingeniero de sistemas con experiencia en el desarrollo de **arquitecturas ba
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RamIsac98&layout=compact&theme=visual_studio_dark&langs_count=6&hide=html,css" alt="Lenguajes más usados" />
 </p>
-
----
-
-### 📫 Contacto
-
-¿Trabajamos juntos? Escríbeme por estos medios:
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/tuusuario" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:ramses.marino@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/RamIsac98">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-> *Reemplaza los enlaces de LinkedIn y email con los tuyos.*
 
 ---
 
